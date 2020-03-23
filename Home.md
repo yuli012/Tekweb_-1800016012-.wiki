@@ -1,13 +1,14 @@
 Welcome to the Tekweb_-1800016012- wiki!
 1.
 Simak materi tentang instalasi Angular
+![NO 01](https://user-images.githubusercontent.com/62318770/77328262-87c8ac80-6cd9-11ea-8374-cb572fb0bbee.PNG)
 
 2.
 Buatlah project baru pada lokal komputer Anda. Berikan nama project itu dengan "tekweb_[nim]"
-
+![NO 2](https://user-images.githubusercontent.com/62318770/77328266-89927000-6cd9-11ea-87d9-c1a2a5146836.PNG)
 3.
 Buatlah file baru dengan nama "halaman-utama.html" yang berisi:
-
+![NO 3](https://user-images.githubusercontent.com/62318770/77328269-8a2b0680-6cd9-11ea-8971-1174d97484ea.PNG)
 
 <h1> [Nama Mahasiswa] </h1>
 <h3>[NIM]</h3>
@@ -39,11 +40,4 @@ Intalasi Angular
 •	kemudian buat file halamanutama.html
 •	save file halamanutama.html pada folder tekwebNIM
 •	Kirim project yang sudah dibuat melalui github
-![NO 5](https://user-images.githubusercontent.com/62318770/77319629-66ad8f00-6ccc-11ea-94bc-0bc4f3020674.PNG)1.
-Simak materi tentang instalasi Angular
 
-2. Buatlah project baru pada lokal komputer Anda. Berikan nama project itu dengan "tekweb_[nim]"
-![NO 2](https://user-images.githubusercontent.com/62318770/77318300-18978c00-6cca-11ea-81c8-145e3a863fdc.PNG)
-3. Buatlah file baru dengan nama "halaman-utama.html" yang berisi:
-![NO 3](https://user-images.githubusercontent.com/62318770/77318722-c014be80-6cca-11ea-8b76-322166de3758.PNG)
-4. Unggah project yang sudah Anda buat ke repositori github yang pekan sebelumnya sudah Anda buat.
