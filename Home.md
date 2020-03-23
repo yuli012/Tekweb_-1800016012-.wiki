@@ -40,4 +40,4 @@ Intalasi Angular
 •	kemudian buat file halamanutama.html
 •	save file halamanutama.html pada folder tekwebNIM
 •	Kirim project yang sudah dibuat melalui github
-
+![NO 5](https://user-images.githubusercontent.com/62318770/77328274-8ac39d00-6cd9-11ea-8358-366c0c6d740f.PNG)
